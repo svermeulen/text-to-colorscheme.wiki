@@ -1,6 +1,3 @@
-Color Scheme Examples
-====
-
 ```lua
   hex_palettes = {
      {
